@@ -1,0 +1,6 @@
+{
+  "name": "墨阅 Folio · 沉浸式 Markdown 阅读工作台",
+  "description": "功能齐全、排版考究的沉浸式 Markdown 阅读与批注工作台，支持上传 .md 文件、自动生成多级目录大纲、全文检索、划词高亮笔记、多主题护眼模式与双栏编辑预览。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
